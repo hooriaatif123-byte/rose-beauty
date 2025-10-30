@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/rose-beauty/static/css/main.b6787b8f.css",
+    "main.js": "/rose-beauty/static/js/main.dbc604fc.js",
+    "static/media/NaturalMakeup.jpg": "/rose-beauty/static/media/NaturalMakeup.e613d14e5f22619df32e.jpg",
+    "static/media/VelvetLipTint.webp": "/rose-beauty/static/media/VelvetLipTint.93c073bf9f9c90fdb033.webp",
+    "static/media/OurPhilosophy.jpg": "/rose-beauty/static/media/OurPhilosophy.74a6d8c77906316af10a.jpg",
+    "static/media/RadiantSkinFoundation.jpg": "/rose-beauty/static/media/RadiantSkinFoundation.0d80a0561d0a15d18a5b.jpg",
+    "static/media/RoseGlowBlush.webp": "/rose-beauty/static/media/RoseGlowBlush.cc99ae3ebaa88fb3685b.webp",
+    "static/media/ShimmerHighlighter.jpg": "/rose-beauty/static/media/ShimmerHighlighter.045db15e62e46bf65e4e.jpg",
+    "static/media/VelvetBlush.jpg": "/rose-beauty/static/media/VelvetBlush.ffae83e0ff3102743177.jpg",
+    "index.html": "/rose-beauty/index.html",
+    "main.b6787b8f.css.map": "/rose-beauty/static/css/main.b6787b8f.css.map",
+    "main.dbc604fc.js.map": "/rose-beauty/static/js/main.dbc604fc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6787b8f.css",
+    "static/js/main.dbc604fc.js"
+  ]
+}
